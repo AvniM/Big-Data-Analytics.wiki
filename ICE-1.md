@@ -29,4 +29,4 @@
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-1/Documention/Github%20Desktop.PNG)
 
 ## ZenHub
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-1/Documention/Zenhub.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-1/Documention/ZenHub.PNG)
