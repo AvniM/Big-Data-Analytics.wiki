@@ -3,19 +3,20 @@
 ## Team Members:
 
 Name: Avni Mehta, Class Id: 11
+
 Name: (Trinada) Raji Muppala, Class Id: 14
 
 # Objective:
 Write a spark program to group the words in a given text file based on their starting letters.
 
 # Input:
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-2/Documention/input.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-2/Documention/input.PNG)
 
 # Output:
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-2/Documention/output.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-2/Documention/output.PNG)
 
 # Code Screenshot
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE-2/Documention/code.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-2/Documention/code.PNG)
 
 # Code Explaination
 1. After importing the libraries, we set the spark configuration and spark context.
