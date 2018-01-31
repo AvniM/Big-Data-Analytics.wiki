@@ -70,7 +70,7 @@ issues:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen3.PNG)
 
 analytics report:
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen4.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen4.png)
 
 # Contritbution of Team Members:
 100% for both since both team members completed the assignment individually.
