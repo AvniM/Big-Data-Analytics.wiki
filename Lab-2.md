@@ -11,6 +11,7 @@ For Movielens dataset, write Spark Transformations and Actions to find the users
 
 ## Input:
 The input for this task is movielens data set having 100k records of tab-separated list of user id | item id | rating | timestamp
+
 [Movielens dataset](https://github.com/AvniM/Big-Data-Analytics/tree/master/Lab/Lab1/Source/input)
 
 # Code
@@ -43,6 +44,7 @@ Lastly saving data do text file . Collecting all the data and printing user id ,
 ## Output:
 Out is printed on the console as well as stored as a text file
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/output1.PNG)
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/output2.PNG)
 
 # Task 2 Objective:
@@ -56,8 +58,14 @@ In GitHub account, create 2 (Source and Documentation) directories and post file
 In ZenHub, Create a board, 3 milestones, at least 5 issues.
 
 ## Output:
+board:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen1.PNG)
+milestones:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen2.PNG)
+issues:
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen3.PNG)
+analytics report:
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen4.PNG)
 
 # Contritbution of Team Members:
 100% for both since both team members completed the assignment individually.
