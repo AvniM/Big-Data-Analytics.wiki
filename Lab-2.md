@@ -51,7 +51,9 @@ Out is printed on the console as well as stored as a text file
 In GitHub account, create 2 (Source and Documentation) directories and post files in appropriate folders. Include the documentation in the wiki page.
 
 ## Output:
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/git1.PNG)
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/git2.PNG)
 
 # Task 3 Objective:
@@ -60,10 +62,13 @@ In ZenHub, Create a board, 3 milestones, at least 5 issues.
 ## Output:
 board:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen1.PNG)
+
 milestones:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen2.PNG)
+
 issues:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen3.PNG)
+
 analytics report:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab1/Documentation/zen4.PNG)
 
