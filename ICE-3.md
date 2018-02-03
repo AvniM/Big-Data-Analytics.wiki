@@ -44,7 +44,7 @@ Evaluate clustering by computing Within Set Sum of Squared Errors , Compare thei
 Sum of Squared error with Cluster 3
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_cluster_3_output.PNG)
 
-Sum of Squared error with Cluster 3
+Sum of Squared error with Cluster 4
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_cluster_4_output.PNG)
 
 Comparion char for culster with 3 cluster with 4
