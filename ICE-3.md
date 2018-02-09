@@ -1,4 +1,4 @@
-## [Link to source code](https://github.com/AvniM/Big-Data-Analytics/tree/master/ICE/ICE3)
+## [Link to source code](https://github.com/AvniM/Big-Data-Analytics/tree/master/ICE/ICE-3)
 
 ## Team Members:
 
@@ -12,16 +12,16 @@ Build the Linear Regression model using 50 iterations , Split data into 70% trai
 Report Training Mean Square Error, Report Test Mean Square Error
 
 ## Input:
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/Input.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/Input.PNG)
 
 ## Output:  Training Mean Square Error, Report Test Mean Square Error
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/linear_reg_output.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/linear_reg_output.PNG)
 
 ## Code Screenshot1
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/linear_code1.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/linear_code1.PNG)
 
 ## Code Screenshot2
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/linear_code2.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/linear_code2.PNG)
 
 
 ## Code Explaination
@@ -37,20 +37,20 @@ Evaluate clustering by computing Within Set Sum of Squared Errors , Compare thei
 
 
 ## Input:
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/Input.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/Input.PNG)
 
 ## Output:  
 Sum of Squared error with Cluster 3
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_cluster_3_output.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/kmeans_cluster_3_output.PNG)
 
 Sum of Squared error with Cluster 4
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_cluster_4_output.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/kmeans_cluster_4_output.PNG)
 
 Comparion chart for culster with 3 cluster with 4
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_report.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/kmeans_report.PNG)
 
 ## Code 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE3/Documentation/kmeans_code.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-3/Documentation/kmeans_code.PNG)
 
 ## Code Explaination
 1. First split the data using "," delimeter
