@@ -14,14 +14,14 @@ The code is run for three different input videos (<15 second) of [McDonald’s c
 
 # Code
 ## Explaination:
-•	In KeyFrameDetection.java, import required libraries for Spark, OpenImj and Clarifai API
-•	In public class KeyFrameDetection, for the given .mkv video, get all the frames from the video.
-•	For frames extraction, iterate over video frames and select the main frames in the video.
-•	Compare SIFT features with neighbouring images. When common features < certain threshold, shot the transition.
-•	Find all the main key points, collect them and output the results as mainframes.
-•	Connect to the Clarifai API server by using API key and access code for the token.
-•	Using this connection, access the mainframes file and scan the image in detail and predict information present in the image.
-•	Update the image with all the possible contents in each image. Output the image.
+1. In KeyFrameDetection.java, import required libraries for Spark, OpenImj and Clarifai API
+2. In public class KeyFrameDetection, for the given .mkv video, get all the frames from the video.
+3. For frames extraction, iterate over video frames and select the main frames in the video.
+4. Compare SIFT features with neighbouring images. When common features < certain threshold, shot the transition.
+5. Find all the main key points, collect them and output the results as mainframes.
+6. Connect to the Clarifai API server by using API key and access code for the token.
+7. Using this connection, access the mainframes file and scan the image in detail and predict information present in the image.
+8. Update the image with all the possible contents in each image. Output the image.
 
 ## Screenshots:
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab2/Documentation/VideoAnnotation/t1_code1.PNG)
