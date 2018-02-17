@@ -41,11 +41,7 @@ Images are from MS COCO dataset. We have Identified 4 categories – animals, pe
 Random Forest
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-5/Documentation/t2_RForest.PNG)
 
-Decision Tree
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-5/Documentation/t2_DCTree.PNG)
 
-Naive Bayes
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-5/Documentation/t2_naiveout.PNG)
 
 # Contritbution of Team Members:
 100% for both since both team members completed the assignment individually.
