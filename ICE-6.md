@@ -11,7 +11,9 @@ Perform fuzzy classification and object detection using Random Forest and Decisi
 
 ## Input:
 The input for this task is a 10-second McDonald commercial. Three images (front facing man, side facing man and mac donald logo) are taken as reference objects.
+
 [Video](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-6/Source/FeatureExtraction/data/mcdonald.mkv)
+
 ![Reference object 1](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-6/Source/FeatureExtraction/data/1.jpg)
 ![Reference object 2](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-6/Source/FeatureExtraction/data/2.jpg)
 ![Reference object 3](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-6/Source/FeatureExtraction/data/3.jpg)
