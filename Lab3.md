@@ -63,3 +63,17 @@ Used the code from the clarify starter and the following changes made.
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput1.png)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput2.png)
+
+# Task 2 problem 2:
+Fuzzy image clasificaiton:
+
+# Code
+## Explaination:
+Used the fuzzy feature Random forest, added http server  code
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/RF_Anderiod_server.PNG)
+
+
+## Output:
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput5.png)
