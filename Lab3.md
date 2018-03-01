@@ -44,3 +44,22 @@ For Naive Bayes needs positive features take absolute value of the features
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/RandomForest.PNG)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/DecisionTree.PNG)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/NaiveBayes.PNG)
+
+# Task 2 Objective:
+Create the android application do the image classification/object detection using clarify Api
+
+Input: 
+Sunflower image from our project data set
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/Clarifai Input.jpg)
+
+# Code
+## Explaination:
+Used the code from the clarify starter and the following changes made.
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidcode3.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidcode2.PNG)
+
+## Output:
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput1.png)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput2.png)
