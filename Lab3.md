@@ -14,7 +14,7 @@ Input:
 Fuzzy test features of the 3 snap shorts –front , side images of the man and mcdonald image 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/front.jpg)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/side.jpg)
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/mcdonald.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/mcdonald.jpg)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/testfeatures.PNG)
 
 # Code
