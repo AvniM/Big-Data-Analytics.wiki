@@ -77,3 +77,14 @@ Used the fuzzy feature Random forest, added http server  code
 ## Output:
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidoutput5.png)
+
+# Task 2 problem 3:
+Fuzzy image clasificaiton:
+
+# Code
+## Code in Andriod to get the image clasification
+
+
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/androidcode1.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab3/Documentation/simpleserver.PNG)
