@@ -17,7 +17,9 @@ Write about TensorFlow Basics including placeholder and feed_dict.
 **TensorFlow**: TensorFlow is a framework created by Google for creating Deep Learning models. Deep Learning is a category of machine learning models that use multi-layer neural networks. The idea of deep learning has been around since 1943. Everything in TensorFlow is based on creating a computational graph.
 
 **Placeholders**: Along with variables, we have placeholders in tensorflow. A placeholder is simply a variable that we will assign data to at a later date. It allows us to create our operations and build our computation graph, without needing the data. In TensorFlow terminology, we then feed data into the graph through these placeholders.
+
 Syntax: tf.placeholder(dtype, shape=None, name=None)
+
 Example: 
 a = tf.placeholder(tf.float32, shape=[3])
 
