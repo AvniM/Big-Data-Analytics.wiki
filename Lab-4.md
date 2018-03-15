@@ -22,7 +22,8 @@ In order to perform the Linear Regression and Softmax on our project dataset, we
 
 •	Convert the resized images to MNIST format. [Reference](https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format) 
 
-**Output is**: 
+**Output is**:
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab4/Documentation/convertoutput.PNG)
 
 ## Code:
@@ -74,6 +75,7 @@ d.	We have increased the no of epochs to 10000 which gave us 40% accuracy. For 1
 
 **Tensorboard Visualization:**
 We have the following visualization:
+
 Cross Entropy: The cross entropy has decreased very slowly from approx. 2.05 in first epoch to approx. 1.60 in the 10000th epoch. 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab4/Documentation/softmaxce.PNG)
 
