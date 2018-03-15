@@ -20,13 +20,14 @@ In order to perform the Linear Regression and Softmax on our project dataset, we
 •	Change the image colour from RGB to black and white.
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab4/Documentation/convertmnistcode1.PNG)
 
-•	Convert the resized images to MNIST format. ![Reference](https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format)
+•	Convert the resized images to MNIST format. [Reference](https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format) 
+
 **Output is**: 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab4/Documentation/convertoutput.PNG)
 
 ## Code:
 **Explanation:**
-•	The code for linear regression has been partly adapted from blog for applying linear regression for MNIST dataset.
+•	The code for linear regression has been partly adapted from [blog](http://www.xiaoliangbai.com/2017/02/01/tensorflow-applying-linear-regression-on-mnist-dataset) for applying linear regression for MNIST dataset.
 •	We read the dataset using tensorflow input_data library.
 •	The hyperparameters set are learning rate = 0.01, batch_size = 30, n_epochs = 50
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab4/Documentation/linearcode1.PNG)
