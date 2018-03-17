@@ -44,13 +44,15 @@ Accuray with 32,64,1024 filters AdagradOptimizer
 
 Cross-Entropy:
 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-8/Documentation/tensorboard.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/tensorboard.PNG)
 
 
 
 ## Observation: 
 
-CNN with 32,64,1024 got good accuracy 
+CNN with 32,64,1024 with 500 Epoc got good accuracy 
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/matrix.PNG)
 
 ## Contritbution of Team Members:
 100% for both since both team members completed the assignment individually.
