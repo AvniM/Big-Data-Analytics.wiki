@@ -23,19 +23,21 @@ Modified the filters to 16,36,128 - 89% for the project data
 
 ## Output:
 
-Accuray with 16,36,128 filters AdamOptimizer
-
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/Adamgrade_16.PNG)
-
 Accuray with 32,64,1024 filters AdamOptimizer
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/Adagrade_32.PNG)
 
-Accuray with 16,36,128 filters AdagradOptimizer
+Accuray with 16,36,128 filters AdamOptimizer
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/Adamgrade_16.PNG)
+
+
+Accuray with 32,64,1024 filters AdagradOptimizer
+
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/Adagrade_32.PNG)
 
-Accuray with 32,64,1024 filters AdagradOptimizer
+Accuray with 16,36,128 filters AdagradOptimizer
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/Adagrade_16.PNG)
 
