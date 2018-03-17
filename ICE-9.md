@@ -52,7 +52,7 @@ Cross-Entropy:
 
 ## Observation: 
 
-CNN with 32,64,1024 with 500 Epoc got good accuracy for project data
+CNN with 32,64,1024 with 500 Epoch got good accuracy for project data
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-9/Documentation/matrix.PNG)
 
