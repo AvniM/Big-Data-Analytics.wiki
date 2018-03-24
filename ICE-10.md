@@ -47,7 +47,7 @@ Tensor board summary:
 
 Tensor board distribution:
 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-10/Documentation/tf2.PNG)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/ICE/ICE-10/Documentation/dist.PNG)
 
 
 
