@@ -59,3 +59,43 @@ FLASK code
 Index.html
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/index_html.PNG) 
+
+## Output:
+
+Accuracy for image classification comparison with CNN Adamoptimizer (500 and 100 epochs) and Adagradoptimiser with 500 epochs.
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/matrix_cnn.PNG)  
+
+Adamoptimizer accuracy 100 epochs
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/Adagrade_32.PNG)  
+
+Adamoptimizer accuracy 500 epochs
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/Adagrade_16.PNG)  
+
+Adagradoptimiser accuracy 500 epochs
+
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/Adamgrade_16.PNG) 
+ 
+ TensorBoard for CNN
+ 
+ ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/tensorboard_cnn.PNG) 
+ 
+ Inception model accuracy output 
+ 
+ ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/inception_category_1.PNG) 
+ ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/inception_category_2.PNG) 
+ 
+ Inception model tensorboard
+ 
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/tensorboard_inception.PNG) 
+ 
+ 
+ Website using FLASK object detection output
+ 
+ ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out1.PNG) 
+ ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out2.PNG) 
+ 
+ FLASK python terminal outpu
+  ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_run3.PNG) 
