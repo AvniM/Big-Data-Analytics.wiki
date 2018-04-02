@@ -54,7 +54,7 @@ Inception model Code:
 FLASK code
 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_1.PNG) 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_2.PNG) 
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_2.png) 
 
 Index.html
 
@@ -64,7 +64,7 @@ Index.html
 
 Accuracy for image classification comparison with CNN Adamoptimizer (500 and 100 epochs) and Adagradoptimiser with 500 epochs.
 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/matrix_cnn.PNG)  
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/accuracy_matrix1.PNG)  
 
 Adamoptimizer accuracy 100 epochs
 
