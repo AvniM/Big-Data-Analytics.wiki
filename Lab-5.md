@@ -62,9 +62,9 @@ Index.html
 
 ## Output:
 
-Accuracy for image classification comparison with CNN Adamoptimizer (500 and 100 epochs) and Adagradoptimiser with 500 epochs.
+Accuracy for image classification comparison with CNN Adamoptimizer (500 and 100 epochs) ,Adagradoptimiser with 500 epochs and Inception model 
 
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/accuracy_matrix1.PNG)  
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/accuracy_matrix2.PNG)  
 
 Adamoptimizer accuracy 100 epochs
 
