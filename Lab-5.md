@@ -94,17 +94,18 @@ Adagradoptimiser accuracy 500 epochs
  
  ## Website using FLASK object detection output
  
-## Correct prediction
+## Correct prediction (out of 20 test images 5 for each category  except 2 images all got predicted correct )
+
 
  ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out1.PNG) 
  ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out2.PNG) 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out5.PNG)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out6.PNG)
 
-## Wrong Prediction (out of 20 images for each category these two predicted wrong)
+## Wrong Prediction (out of 20 test images 5 for each category these two predicted wrong)
 
  ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out3.PNG)
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_out4.PNG)
  
- FLASK python terminal outpu
+ ## FLASK python terminal output
   ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab5/Documentation/flask_run3.PNG) 
