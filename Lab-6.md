@@ -26,7 +26,9 @@ No pre-processing of data required.
 
 ## Output:
 Android application using Spark 
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t1o1.PNG)  
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t1o2.PNG)  
 
 
