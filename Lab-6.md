@@ -19,6 +19,7 @@ No pre-processing of data required.
 ## Code:
 **Explanation:**
 •	The code for Spark API is created using ionic application.
+
 •	Ionic is calls the spark server and the server calls the random forest classifier that is trained on our project dataset.
 
 
@@ -41,18 +42,25 @@ No pre-processing of data required for TensorFlow Inception model. However, for 
 
 **Explanation:**
 •	The code for TensorFlow Rest API is created using ionic application.
+
 •	Ionic is used to connect the FLASK API with android application.
+
 •	The FLASK API calls the inception model that is trained on our project dataset. 
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t2c1.png)  
+
 •	Only the last layer of the inception model is retrained for our project categories
+
 •	The hyper parameters set are learning rate = 0.01, train_batch_size = 100, n_epochs = 200
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t2c2.png)  
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t2c3.png)  
   
 
 ## Output:
 The TensorFlow Inception model is run on web is able to predict the category of the dataset.  Out of 20 test images, 2 were classified incorrectly. However, we are facing issues while running on android
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t2o1.PNG)  
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t2o2.PNG)  
 
 
@@ -78,17 +86,20 @@ No pre-processing of data required for TensorFlow Inception model. However, for 
 **Explanation:**
 
 a.	The code for TensorFlow Lite is adapted from this link.
+
 b.	This app basically takes single input at a time. It resizes the input frame to a fixed height and width, and the resized image is converted to Byte Buffer. 
+
 c.	The trained model has over 1000 categories and the application sorts the probability of the categories and displays top three.
+
 d.	It basically gives fuzzy classification for an image
   
 
 ## Output:
 The image is predicted correctly
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o1.png)
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o1.PNG)
 
 The image is not predicted correctly as the image is taken using camera from image on the laptop  
-![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o2.png)  
+![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o2.PNG)  
 
 
 ## Contritbution of Team Members:
