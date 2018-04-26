@@ -17,6 +17,7 @@ No pre-processing of data required.
 
 
 ## Code:
+
 **Explanation:**
 •	The code for Spark API is created using ionic application.
 
@@ -41,6 +42,7 @@ No pre-processing of data required for TensorFlow Inception model. However, for 
 ## Code: 
 
 **Explanation:**
+
 •	The code for TensorFlow Rest API is created using ionic application.
 
 •	Ionic is used to connect the FLASK API with android application.
@@ -100,7 +102,3 @@ The image is predicted correctly
 
 The image is not predicted correctly as the image is taken using camera from image on the laptop  
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o2.PNG)  
-
-
-## Contritbution of Team Members:
-100% for both since both team members completed the assignment individually.
