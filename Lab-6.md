@@ -98,7 +98,9 @@ d.	It basically gives fuzzy classification for an image
 
 ## Output:
 The image is predicted correctly
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o1.png)
 
 The image is not predicted correctly as the image is taken using camera from image on the laptop  
+
 ![](https://github.com/AvniM/Big-Data-Analytics/blob/master/Lab/Lab6/Documentation/t3o2.png)  
